@@ -12,5 +12,12 @@
     "version": 4,
     "about": "My own app store",
     "url": "https://github.com/jahcianokwasi-lang/my-apps/releases/download/store-v4/My.Store.2.apk"
+    },
+  {
+    "name": "Lumo",
+    "package": "com.example.lumo",
+    "version": 1,
+    "about": "My music app",
+    "url": "https://github.com/jahcianokwasi-lang/my-apps/releases/download/lumo-v1/Lumo.apk"
   }
 ]
